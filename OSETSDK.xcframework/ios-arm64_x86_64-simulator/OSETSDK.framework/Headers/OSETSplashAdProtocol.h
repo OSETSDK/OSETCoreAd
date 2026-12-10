@@ -35,6 +35,9 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (void)setSkipCountdown:(NSTimeInterval)countdown;
 
+/// 普通聚合请求实际领用了库存开屏。渠道可在成功开始展示时补记这次复用。
+- (void)oset_markSplashCacheHit;
+
 @end
 
 #pragma mark - 开屏广告代理协议
